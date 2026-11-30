@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="NYTSolvers.ConsoleApp\NYTSolvers.ConsoleApp.csproj" Id="408ecca8-702b-4dc1-9192-3940ed71b35b" />
+  <Project Path="NYTSolvers.Core\NYTSolvers.Core.csproj" Id="224da18b-d206-428b-9123-e018cffd8643" />
+  <Project Path="NYTSolvers.Sudoku\NYTSolvers.Sudoku.csproj" Id="b50587a1-d915-449c-8d76-77b458718556" />
+  <Project Path="NYTSolvers.Web\NYTSolvers.Web.csproj" Id="91e6971f-77b6-4258-851e-c48d4f84b79b" />
+  <Project Path="NYTSolvers.Wordle\NYTSolvers.Wordle.csproj" Id="7be72361-8944-4f9e-9f26-9079d9c45973" />
+</Solution>

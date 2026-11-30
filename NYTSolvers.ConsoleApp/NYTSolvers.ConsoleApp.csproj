@@ -1,0 +1,26 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Playwright" Version="1.64.1" />
+    <PackageReference Include="OpenCvSharp4" Version="4.13.0.20260627" />
+    <PackageReference Include="OpenCvSharp4.Extensions" Version="4.13.0.20260627" />
+    <PackageReference Include="OpenCvSharp4.runtime.win" Version="4.13.0.20260627" />
+    <PackageReference Include="Tesseract" Version="5.2.0" />
+    <PackageReference Include="Tesseract.Drawing" Version="5.2.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\NYTSolvers.Core\NYTSolvers.Core.csproj" />
+    <ProjectReference Include="..\NYTSolvers.Sudoku\NYTSolvers.Sudoku.csproj" />
+    <ProjectReference Include="..\NYTSolvers.Web\NYTSolvers.Web.csproj" />
+    <ProjectReference Include="..\NYTSolvers.Wordle\NYTSolvers.Wordle.csproj" />
+  </ItemGroup>
+
+</Project>
